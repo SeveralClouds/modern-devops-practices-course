@@ -10,9 +10,9 @@ Developers dramatically outnumber security staff. It can be challenging for an o
 ## What tools can be used for SAST?
 Together we will practice how to use [Trivy](https://aquasecurity.github.io/trivy/v0.45/), [Sonar](https://www.sonarsource.com/) and [Sync](https://snyk.io/)
 
-## Sync
+## Synk
 Snyc offers multiple security solutions:
-- **Snyc Code** \
+- **Snyk Code** \
 Snyk Code works in the IDEs and SCMs where the developers build and review code and provides fast, actionable, and meaningful results to fix issues in real-time.
 
 - **Snyk Open Source** \
